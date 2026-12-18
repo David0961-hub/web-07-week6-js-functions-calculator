@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini calculator - JS functions</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <h1>Mini calculator</h1>
+    <p class="subtitle">
+      Two numbers, one operation, a short history. Written with ES modules:
+      operations, helpers and DOM code live in separate files.
+    </p>
+  </header>
+
+  <main>
+    <section class="panel">
+      <h2>Calculate</h2>
+
+      <div class="calc-row">
+        <label for="leftNum">First number</label>
+        <input type="number" id="leftNum" value="12" step="any">
+      </div>
+
+      <div class="calc-row">
+        <label for="opSelect">Operation</label>
+        <select id="opSelect">
+          <option value="+">+ addition</option>
+          <option value="-">- subtraction</option>
+          <option value="*">* multiplication</option>
+          <option value="/">/ division</option>
+          <option value="%">% remainder</option>
+          <option value="^">^ power</option>
+        </select>
+      </div>
+
+      <div class="calc-row">
+        <label for="rightNum">Second number</label>
+        <input type="number" id="rightNum" value="4" step="any">
+      </div>
+
+      <div class="buttons">
+        <button type="button" id="btnCalc">Calculate</button>
+        <button type="button" id="btnClear" class="btn-secondary">Clear history</button>
+      </div>
+
+      <p class="result" id="resultLine">Result will appear here.</p>
+      <p class="error" id="errorLine" role="alert" aria-live="polite"></p>
+    </section>
+
+    <section class="panel">
+      <h2>History</h2>
+      <p class="hint" id="historySummary">No calculations yet.</p>
+      <ol class="history" id="historyList">
+        <li class="empty">Empty.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>PS, JS functions. Yuhta, group CS-1-26.</p>
+  </footer>
+
+  <!-- модули: путь строго с ./ и расширением .js -->
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

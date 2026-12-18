@@ -1,0 +1,178 @@
+:root {
+  --bg: #f2f4f7;
+  --panel: #ffffff;
+  --border: #d8dde4;
+  --text: #1f2430;
+  --muted: #667085;
+  --accent: #2f6f4f;
+  --accent-dark: #245a40;
+  --error: #b42318;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 16px 48px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+}
+
+.page-header,
+main,
+.page-footer {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.page-header {
+  padding-top: 32px;
+}
+
+h1 {
+  font-size: 1.7rem;
+  margin: 0 0 6px;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin: 0 0 14px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.calc-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.calc-row label {
+  width: 130px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+.calc-row input,
+.calc-row select {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  font-size: 0.97rem;
+  font-family: inherit;
+  background: #fff;
+}
+
+.calc-row input:focus,
+.calc-row select:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+button {
+  padding: 9px 20px;
+  border: none;
+  border-radius: 5px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.95rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background: var(--accent-dark);
+}
+
+.btn-secondary {
+  background: #e7eaef;
+  color: var(--text);
+}
+
+.btn-secondary:hover {
+  background: #d5dae1;
+}
+
+.result {
+  margin: 18px 0 4px;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.error {
+  margin: 0;
+  min-height: 1.3em;
+  color: var(--error);
+  font-size: 0.92rem;
+}
+
+.hint {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.history {
+  margin: 0;
+  padding-left: 22px;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9rem;
+}
+
+.history li {
+  padding: 4px 0;
+  border-bottom: 1px dashed var(--border);
+}
+
+.history li:last-child {
+  border-bottom: none;
+}
+
+.history .failed {
+  color: var(--error);
+}
+
+.history .empty {
+  color: var(--muted);
+  font-family: inherit;
+  list-style: none;
+  margin-left: -22px;
+}
+
+.page-footer {
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+@media (min-width: 640px) {
+  h1 {
+    font-size: 2rem;
+  }
+}
