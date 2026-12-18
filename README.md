@@ -23,6 +23,17 @@ python3 -m http.server 8000
 открыть `http://localhost:8000`. Вместо этого подойдёт и расширение Live
 Server в VS Code.
 
+## Репозиторий и GitHub Pages
+
+- Репозиторий: https://github.com/David0961-hub/web-07-week6-js-functions-calculator
+- Сайт: https://david0961-hub.github.io/web-07-week6-js-functions-calculator/
+
+Статус проверен 18.12.2026 через `gh api repos/David0961-hub/web-07-week6-js-functions-calculator/pages`:
+`status: built`, источник `main` / `/ (root)`. По HTTP: корень — `200`,
+`css/styles.css`, `js/main.js`, `js/operations.js`, `js/utils.js` — все `200`,
+модули отдаются с `content-type: application/javascript`. На Pages модули
+запускаются как положено, потому что страница открывается по `https://`.
+
 ## Структура
 
 ```
